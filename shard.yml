@@ -1,0 +1,10 @@
+name: ara6004
+version: 0.1.0
+authors:
+  - allyxzs
+description: "My Neighborhood Guide — Guide to neighborhood history and memory (ARA 6004, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6004:
+    main: src/main.cr
